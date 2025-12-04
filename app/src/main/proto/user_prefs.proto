@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "com.encryptedsharedprefrencesdemo.data.local";
+option java_multiple_files = true;
+
+message UserPreferences {
+  bool is_login = 1;
+  string user_id = 2;
+}
